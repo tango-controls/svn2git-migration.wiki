@@ -127,4 +127,4 @@ Here are the pieces of information needed to be able to achieve the migration of
 - Date from when svn commits should be forbidden or if svn commits are still tolerated, there is the possibility to display a warning asking users to duplicate their commits using pull requests on the new GitHub repository.
 - Specific requirements should be explicitly detailed. For instance, if several svn directories need to be merged into a single GitHub repository (as it was done for cppTango).
 
-All this info can be sent via e-mail to Igor (Igor.Khokhriakov _\<at\>_ hzg _\<dot\>_ de) and Reynald (bourtemb _\<at\>_ esrf _\<dot\>_ fr), who are currently taking care of the move to GitHub.
+If you are a Tango kernel project maintainer, all the above pieces of info related to your projects should be sent via e-mail to Igor (Igor.Khokhriakov _\<at\>_ hzg _\<dot\>_ de) **and** Reynald (bourtemb _\<at\>_ esrf _\<dot\>_ fr), who are currently taking care of the move to GitHub.
