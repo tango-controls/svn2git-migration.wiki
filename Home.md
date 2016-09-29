@@ -1,4 +1,4 @@
-# tango-controls migration from Sourceforge SVN to Github status
+# [Tango-controls](http://www.tango-controls.org) migration from Sourceforge SVN to Github status
 
 ## Introduction
 [tango-cs](https://sourceforge.net/projects/tango-cs) and [tango-ds](https://sourceforge.net/projects/tango-ds) Sourceforge projects are currently being moved to GitHub under the [tango-controls GitHub organization](https://github.com/tango-controls).
@@ -114,4 +114,17 @@ The following table will present the current status of the migration of the tang
 
 The other Tango device servers will be migrated in an automated way probably once all the tango-cs projects will have been migrated, unless device servers maintainers want to do the job themselves before like Sergi Rubio did for PANIC software.
 
-### info needed
+### Info needed
+In the above table, there are many cells where it is written "Info needed".
+Here are the pieces of information needed to be able to achieve the migration of any tango-cs project:
+- Project responsible name and e-mail
+- New repository name on tango-controls GitHub organization
+- GitHub accounts of the persons who should have admin permissions on the new repository. These persons will be responsible to manage the list of persons having write access (push permissions) on the repository. External contributors for the project should contribute via Fork + Pull Request mechanism in any case.
+- Map of svn accounts <-> Github accounts for the users having already committed something for this project in svn (if relevant).
+- List of Sourceforge tickets to be transferred (can be specified using expressions like: all the tickets from category _CCC _and having labels _LLL_, plus tickets having numbers _n1_,_n2_..._nx_, without the tickets assigned to John Doe).
+- Map of svn accounts <-> Github accounts for the users having tickets assigned to them for this projects
+- Date from when the move can be done
+- Date from when svn commits should be forbidden or if svn commits are still tolerated, there is the possibility to display a warning asking users to duplicate their commits using pull requests on the new GitHub repository.
+- Specific requirements should be explicitly detailed. For instance, if several svn directories need to be merged into a single GitHub repository (as it was done for cppTango).
+
+All this info can be sent via e-mail to Igor (Igor.Khokhriakov _\<at\>_ hzg _\<dot\>_ de) and Reynald (bourtemb _\<at\>_ esrf _\<dot\>_ fr), who are currently taking care of the move to GitHub.
