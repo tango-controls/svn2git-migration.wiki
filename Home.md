@@ -8,7 +8,7 @@ This page will present the current status of the migration.
 ### tango-cs
 The following table will present the current status of the migration of the main tango kernel projects (from [tango-cs](https://sourceforge.net/projects/tango-cs) Sourceforge project).
 
-| **svn directory** | **source code migration status** | **tickets migration status** | ** Commits on Sourceforge ** |
+| **svn directory** | **source code migration status** | **tickets migration status** | **Commits on Sourceforge** |
 | --- | --- | --- | --- |
 |distrib/source|migration in progress to https://github.com/tango-controls/TangoSourceDistribution|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github. A warning message is displayed during svn commits.|
 |api/cpp/log4tango|migrated to https://github.com/tango-controls/cppTango|tickets migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github. A warning message is displayed during svn commits.|
@@ -23,83 +23,95 @@ The following table will present the current status of the migration of the main
 |idl|migrated to https://github.com/tango-controls/Tango-idl|tickets not yet migrated|commits should probably be forbidden on svn (To be done)|
 |share/fandango|migrated to https://github.com/tango-controls/fandango|tickets not yet migrated|commits are forbidden on svn|
 |bindings/PyTango|Github ownership transfer needed|tickets not yet migrated(Needed?)|
-|gui/tgraphicsplot|Infos needed|tickets not yet migrated|
-|gui/qtango|Infos needed|tickets not yet migrated|
-|gui/qdddplot|Infos needed|tickets not yet migrated|
-|gui/tau|Infos needed|tickets not yet migrated|
-|gui/qgraphicsplot|Infos needed|tickets not yet migrated|
-|gui/taurus|Infos needed|tickets not yet migrated|
-|gui/atk|Infos needed|tickets not yet migrated|
-|gui/qwt5-qt5|Infos needed|tickets not yet migrated|
+|gui/tgraphicsplot|Info needed|tickets not yet migrated|
+|gui/qtango|Info needed|tickets not yet migrated|
+|gui/qdddplot|Info needed|tickets not yet migrated|
+|gui/tau|Info needed|tickets not yet migrated|
+|gui/qgraphicsplot|Info needed|tickets not yet migrated|
+|gui/taurus|Info needed|tickets not yet migrated|
+|gui/atk|Info needed|tickets not yet migrated|
+|gui/qwt5-qt5|Info needed|tickets not yet migrated|
 |distrib/debian|will not be migrated|Not applicable|
-|api/java/client/web/client|Infos needed|tickets not yet migrated|
-|api/java/client/web/common|Infos needed|tickets not yet migrated|
-|api/java/client/web/server|Infos needed|tickets not yet migrated|
-|api/java/client/JTangoClientLang|Infos needed|tickets not yet migrated|
-|api/java/common/JTangoParent|Infos needed|tickets not yet migrated|
-|api/java/common/JTangoCommons|Infos needed|tickets not yet migrated|
-|api/java/common/IDL|Infos needed|tickets not yet migrated|
-|api/java/server/JTangoServer|Infos needed|tickets not yet migrated|
-|api/java/server/TestDevice|Infos needed|tickets not yet migrated|
-|api/java/server/JTangoServerLang|Infos needed|tickets not yet migrated|
-|doc/guidelines|Infos needed|tickets not yet migrated|
-|doc/manual|Infos needed|tickets not yet migrated|
-|archiving/tool/XmlReaderCDMA|Infos needed|tickets not yet migrated|
-|archiving/tool/snap/bensikinArchivingGUI|Infos needed|tickets not yet migrated|
-|archiving/tool/ArchivingPluginCDMA|Infos needed|tickets not yet migrated|
-|archiving/tool/AlarmArchivingGUI|Infos needed|tickets not yet migrated|
-|archiving/tool/common/sgadArchivingGUI|Infos needed|tickets not yet migrated|
-|archiving/tool/common/commonArchivingGUI|Infos needed|tickets not yet migrated|
-|archiving/tool/PyTangoArchiving|Infos needed|tickets not yet migrated|
-|archiving/tool/hdbtdb/mamboArchivingGUI|Infos needed|tickets not yet migrated|
-|archiving/api/AlarmArchivingApi|Infos needed|tickets not yet migrated|
-|archiving/api/hdbtdbArchivingApi|Infos needed|tickets not yet migrated|
-|archiving/api/snapArchivingApi|Infos needed|tickets not yet migrated|
-|archiving/api/commonArchivingApi|Infos needed|tickets not yet migrated|
-|archiving/hdb++/libhdb++|Infos needed|no ticket to migrate|
-|archiving/hdb++/gui/jhdbviewer|Infos needed|no ticket to migrate|
-|archiving/hdb++/gui/java-configurator|Infos needed|no ticket to migrate|
-|archiving/hdb++/hdbextractor/cpp|Infos needed|no ticket to migrate|
-|archiving/hdb++/hdbextractor/java|Infos needed|no ticket to migrate|
-|archiving/hdb++/doc/hdb++-design-guidelines|Infos needed|no ticket to migrate|
-|archiving/hdb++/doc/meetings/2014.09.19|Infos needed|no ticket to migrate|
-|archiving/hdb++/hdb++cm|Infos needed|no ticket to migrate|
-|archiving/hdb++/libhdbmysql|Infos needed|no ticket to migrate|
-|archiving/hdb++/libhdb++cassandra|Infos needed|no ticket to migrate|
-|archiving/hdb++/libhdb++mysql|Infos needed|no ticket to migrate|
-|archiving/hdb++/hdb++es|Infos needed|no ticket to migrate|
-|archiving/server/hdbtdbArchivingServers|Infos needed|tickets not yet migrated|
-|archiving/server/AutomaticLongTermTDB|Infos needed|tickets not yet migrated|
-|archiving/server/snapArchivingServers|Infos needed|tickets not yet migrated|
-|archiving/server/AlarmArchivingServers|Infos needed|tickets not yet migrated|
-|archiving/server/HDBTDBArchivingWatcher|Infos needed|tickets not yet migrated|
-|tools/test|Infos needed|tickets not yet migrated|
+|api/java/client/web/client|Info needed|tickets not yet migrated|
+|api/java/client/web/common|Info needed|tickets not yet migrated|
+|api/java/client/web/server|Info needed|tickets not yet migrated|
+|api/java/client/JTangoClientLang|Info needed|tickets not yet migrated|
+|api/java/common/JTangoParent|Info needed|tickets not yet migrated|
+|api/java/common/JTangoCommons|Info needed|tickets not yet migrated|
+|api/java/common/IDL|Info needed|tickets not yet migrated|
+|api/java/server/JTangoServer|Info needed|tickets not yet migrated|
+|api/java/server/TestDevice|Info needed|tickets not yet migrated|
+|api/java/server/JTangoServerLang|Info needed|tickets not yet migrated|
+|doc/guidelines|Info needed|tickets not yet migrated|
+|doc/manual|Info needed|tickets not yet migrated|
+|archiving/tool/XmlReaderCDMA|Info needed|tickets not yet migrated|
+|archiving/tool/snap/bensikinArchivingGUI|Info needed|tickets not yet migrated|
+|archiving/tool/ArchivingPluginCDMA|Info needed|tickets not yet migrated|
+|archiving/tool/AlarmArchivingGUI|Info needed|tickets not yet migrated|
+|archiving/tool/common/sgadArchivingGUI|Info needed|tickets not yet migrated|
+|archiving/tool/common/commonArchivingGUI|Info needed|tickets not yet migrated|
+|archiving/tool/PyTangoArchiving|Info needed|tickets not yet migrated|
+|archiving/tool/hdbtdb/mamboArchivingGUI|Info needed|tickets not yet migrated|
+|archiving/api/AlarmArchivingApi|Info needed|tickets not yet migrated|
+|archiving/api/hdbtdbArchivingApi|Info needed|tickets not yet migrated|
+|archiving/api/snapArchivingApi|Info needed|tickets not yet migrated|
+|archiving/api/commonArchivingApi|Info needed|tickets not yet migrated|
+|archiving/hdb++/libhdb++|Info needed|no ticket to migrate|
+|archiving/hdb++/gui/jhdbviewer|Info needed|no ticket to migrate|
+|archiving/hdb++/gui/java-configurator|Info needed|no ticket to migrate|
+|archiving/hdb++/hdbextractor/cpp|Info needed|no ticket to migrate|
+|archiving/hdb++/hdbextractor/java|Info needed|no ticket to migrate|
+|archiving/hdb++/doc/hdb++-design-guidelines|Info needed|no ticket to migrate|
+|archiving/hdb++/doc/meetings/2014.09.19|Info needed|no ticket to migrate|
+|archiving/hdb++/hdb++cm|Info needed|no ticket to migrate|
+|archiving/hdb++/libhdbmysql|Info needed|no ticket to migrate|
+|archiving/hdb++/libhdb++cassandra|Info needed|no ticket to migrate|
+|archiving/hdb++/libhdb++mysql|Info needed|no ticket to migrate|
+|archiving/hdb++/hdb++es|Info needed|no ticket to migrate|
+|archiving/server/hdbtdbArchivingServers|Info needed|tickets not yet migrated|
+|archiving/server/AutomaticLongTermTDB|Info needed|tickets not yet migrated|
+|archiving/server/snapArchivingServers|Info needed|tickets not yet migrated|
+|archiving/server/AlarmArchivingServers|Info needed|tickets not yet migrated|
+|archiving/server/HDBTDBArchivingWatcher|Info needed|tickets not yet migrated|
+|tools/test|Info needed|tickets not yet migrated|
 |tools/notifd2db|will not be migrated|Not applicable|
-|tools/vacca|Infos needed|tickets not yet migrated|
-|tools/astor|Infos needed|tickets not yet migrated|
-|tools/weblauncher|Infos needed|tickets not yet migrated|
-|tools/atktuning|Infos needed|tickets not yet migrated|
-|tools/panels|Infos needed|tickets not yet migrated|
-|tools/tango_admin|Infos needed|tickets not yet migrated|
-|tools/classes2www|Infos needed|tickets not yet migrated|
-|tools/pysynoptictree|Infos needed|tickets not yet migrated|
-|tools/jive|Infos needed|tickets not yet migrated|
-|tools/atkpanel|Infos needed|tickets not yet migrated|
-|tools/tool_panels|Infos needed|tickets not yet migrated|
-|tools/pogo|Infos needed|tickets not yet migrated|
-|tools/pogo/pogo6|Infos needed|tickets not yet migrated|
-|tools/logviewer|Infos needed|tickets not yet migrated|
-|tools/devicetree|Infos needed|tickets not yet migrated|
-|classes/cpp/starter|Infos needed|tickets not yet migrated|
-|share/workbench|Infos needed|tickets not yet migrated|
-|share/yat|Infos needed|tickets not yet migrated|
-|share/nexuscpp|Infos needed|tickets not yet migrated|
-|share/weblauncher|Infos needed|tickets not yet migrated|
-|share/imagej|Infos needed|tickets not yet migrated|
-|share/synoptictree|Infos needed|tickets not yet migrated|
-|share/yat4tango
-|share/nexus4tango
-|bindings/igorpro
-|bindings/c_binding
-|bindings/matlab
-|bindings/labview
+|tools/vacca|Info needed|tickets not yet migrated|
+|tools/astor|Info needed|tickets not yet migrated|
+|tools/weblauncher|Info needed|tickets not yet migrated|
+|tools/atktuning|Info needed|tickets not yet migrated|
+|tools/panels|Info needed|tickets not yet migrated|
+|tools/tango_admin|Info needed|tickets not yet migrated|
+|tools/classes2www|Info needed|tickets not yet migrated|
+|tools/pysynoptictree|Info needed|tickets not yet migrated|
+|tools/jive|Info needed|tickets not yet migrated|
+|tools/atkpanel|Info needed|tickets not yet migrated|
+|tools/tool_panels|Info needed|tickets not yet migrated|
+|tools/pogo|Info needed|tickets not yet migrated|
+|tools/pogo/pogo6|Info needed|tickets not yet migrated|
+|tools/logviewer|Info needed|tickets not yet migrated|
+|tools/devicetree|Info needed|tickets not yet migrated|
+|classes/cpp/starter|Info needed|tickets not yet migrated|
+|share/workbench|Info needed|tickets not yet migrated|
+|share/yat|Info needed|tickets not yet migrated|
+|share/nexuscpp|Info needed|tickets not yet migrated|
+|share/weblauncher|Info needed|tickets not yet migrated|
+|share/imagej|Info needed|tickets not yet migrated|
+|share/synoptictree|Info needed|tickets not yet migrated|
+|share/yat4tango|Info needed|tickets not yet migrated|
+|share/nexus4tango|Info needed|tickets not yet migrated|
+|bindings/igorpro|Info needed|tickets not yet migrated|
+|bindings/c_binding|Info needed|tickets not yet migrated|
+|bindings/matlab|Info needed|tickets not yet migrated|
+|bindings/labview|Info needed|tickets not yet migrated|
+
+### tango-ds
+The following table will present the current status of the migration of the tango device servers (from [tango-ds](https://sourceforge.net/projects/tango-ds) Sourceforge project).
+
+| **svn directory** | **source code migration status** | **tickets migration status** | **Commits on Sourceforge** |
+| --- | --- | --- | --- |
+|Clients/python/Panic|migrated to https://github.com/tango-controls/PANIC|tickets not yet migrated|Commits are forbidden on svn Sourceforge|
+|DeviceClasses/SoftwareSystem/PyAlarm|migrated to https://github.com/tango-controls/PANIC|tickets not yet migrated|Commits are forbidden on svn Sourceforge|
+
+The other Tango device servers will be migrated in an automated way probably once all the tango-cs projects will have been migrated, unless device servers maintainers want to do the job themselves before like Sergi Rubio did for PANIC software.
+
+### info needed
