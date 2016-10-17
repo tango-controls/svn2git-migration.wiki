@@ -122,7 +122,7 @@ Here are the pieces of information needed to be able to achieve the migration of
 - GitHub accounts of the persons who should have admin permissions on the new repository. These persons will be responsible to manage the list of persons having write access (push permissions) on the repository. External contributors for the project should contribute via Fork + Pull Request mechanism in any case.
 - Map of svn accounts <-> Github accounts for the users having already committed something for this project in svn (if relevant).
 - List of Sourceforge tickets to be transferred (can be specified using expressions like: all the tickets from category _CCC _and having labels _LLL_, plus tickets having numbers _n1_,_n2_..._nx_, without the tickets assigned to John Doe).
-- Map of svn accounts <-> Github accounts for the users having tickets assigned to them for this projects
+- Map of svn accounts <-> Github accounts for the users having tickets assigned to them for this project
 - Date from when the move can be done
 - Date from when svn commits should be forbidden or if svn commits are still tolerated, there is the possibility to display a warning asking users to duplicate their commits using pull requests on the new GitHub repository.
 - Specific requirements should be explicitly detailed. For instance, if several svn directories need to be merged into a single GitHub repository (as it was done for cppTango).
