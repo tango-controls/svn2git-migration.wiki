@@ -111,6 +111,7 @@ The following table will present the current status of the migration of the tang
 | --- | --- | --- | --- |
 |Clients/python/Panic|migrated to https://github.com/tango-controls/PANIC|tickets not yet migrated|Commits are forbidden on svn Sourceforge|
 |DeviceClasses/SoftwareSystem/PyAlarm|migrated to https://github.com/tango-controls/PANIC|tickets not yet migrated|Commits are forbidden on svn Sourceforge|
+|DeviceClasses/Simulators/SimulatorDS|migrated to https://github.com/tango-controls/SimulatorDS|tickets not yet migrated|Commits are forbidden on svn Sourceforge|
 
 The other Tango device servers will be migrated in an automated way probably once all the tango-cs projects will have been migrated, unless device servers maintainers want to do the job themselves before like Sergi Rubio did for PANIC software.
 
