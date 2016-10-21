@@ -26,9 +26,9 @@ The following table will present the current status of the migration of the main
 |gui/tgraphicsplot|Info needed|tickets not yet migrated|
 |gui/qtango|Info needed|tickets not yet migrated|
 |gui/qdddplot|Info needed|tickets not yet migrated|
-|gui/tau|Info needed|tickets not yet migrated|
+|gui/tau|DO NOT MIGRATE|Obsolete.|
 |gui/qgraphicsplot|Info needed|tickets not yet migrated|
-|gui/taurus|Info needed|tickets not yet migrated|
+|gui/taurus|DO NOT MIGRATE|Obsolete repo. Taurus is on a [separate project now](http:taurus-scada.org) .|
 |gui/atk|Info needed|tickets not yet migrated|
 |gui/qwt5-qt5|Info needed|tickets not yet migrated|
 |distrib/debian|will not be migrated|Not applicable|
