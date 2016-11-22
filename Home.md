@@ -10,11 +10,11 @@ The following table will present the current status of the migration of the main
 
 | **svn directory** | **source code migration status** | **tickets migration status** | **Commits on Sourceforge** |
 | --- | --- | --- | --- |
-|distrib/source|migration in progress to https://github.com/tango-controls/TangoSourceDistribution|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github. A warning message is displayed during svn commits.|
-|api/cpp/log4tango|migrated to https://github.com/tango-controls/cppTango|tickets migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github. A warning message is displayed during svn commits.|
-|api/cpp/cpp_test_suite|migrated to https://github.com/tango-controls/cppTango|tickets migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github. A warning message is displayed during svn commits.|
-|api/cpp/cppapi|migrated to https://github.com/tango-controls/cppTango|tickets migrated until 27/10/2016|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github. A warning message is displayed during svn commits.|
-|api/cpp/cpp_test_ds|migrated to https://github.com/tango-controls/cppTango|tickets migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github. A warning message is displayed during svn commits.|
+|distrib/source|migration in progress to https://github.com/tango-controls/TangoSourceDistribution|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
+|api/cpp/log4tango|migrated to https://github.com/tango-controls/cppTango|tickets migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
+|api/cpp/cpp_test_suite|migrated to https://github.com/tango-controls/cppTango|tickets migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
+|api/cpp/cppapi|migrated to https://github.com/tango-controls/cppTango|tickets migrated until 27/10/2016|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
+|api/cpp/cpp_test_ds|migrated to https://github.com/tango-controls/cppTango|tickets migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
 |classes/cpp/TangoTest|migrated to https://github.com/tango-controls/TangoTest|tickets not yet migrated|commits should probably be forbidden on svn (To be done)|
 |api/java/client/tangorb|migrated to https://github.com/tango-controls/JTango|tickets not yet migrated|commits should probably be forbidden on svn (To be done)|
 |classes/cpp/dbase|migrated to https://github.com/tango-controls/TangoDatabase|tickets not yet migrated|commits should probably be forbidden on svn (To be done)|
@@ -29,7 +29,7 @@ The following table will present the current status of the migration of the main
 |gui/tau|DO NOT MIGRATE|Obsolete.|
 |gui/qgraphicsplot|Info needed|tickets not yet migrated|
 |gui/taurus|DO NOT MIGRATE|Obsolete repo. Taurus is on a [separate project now](http:taurus-scada.org) .|
-|gui/atk|Info needed|tickets not yet migrated|
+|gui/atk|migrated to https://github.com/tango-controls/atk|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
 |gui/qwt5-qt5|Info needed|tickets not yet migrated|
 |distrib/debian|will not be migrated|Not applicable|
 |api/java/client/web/client|Info needed|tickets not yet migrated|
@@ -76,21 +76,21 @@ The following table will present the current status of the migration of the main
 |tools/test|Info needed|tickets not yet migrated|
 |tools/notifd2db|will not be migrated|Not applicable|
 |tools/vacca|Info needed|tickets not yet migrated|
-|tools/astor|Info needed|tickets not yet migrated|
+|tools/astor|migrated to https://github.com/tango-controls/astor|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
 |tools/weblauncher|Info needed|tickets not yet migrated|
-|tools/atktuning|Info needed|tickets not yet migrated|
+|tools/atktuning|migrated to https://github.com/tango-controls/atk-tuning|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
 |tools/panels|Info needed|tickets not yet migrated|
 |tools/tango_admin|Info needed|tickets not yet migrated|
 |tools/classes2www|Info needed|tickets not yet migrated|
 |tools/pysynoptictree|Info needed|tickets not yet migrated|
-|tools/jive|Info needed|tickets not yet migrated|
+|tools/jive|migrated to https://github.com/tango-controls/jive|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
 |tools/atkpanel|Info needed|tickets not yet migrated|
-|tools/tool_panels|Info needed|tickets not yet migrated|
-|tools/pogo|Info needed|tickets not yet migrated|
-|tools/pogo/pogo6|Info needed|tickets not yet migrated|
-|tools/logviewer|Info needed|tickets not yet migrated|
+|tools/tool_panels|deprecated|nothing to be done|
+|tools/pogo|migration in progress to https://github.com/tango-controls/starter|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
+|tools/pogo/pogo6|will not be migrated (deprecated)|tickets not yet migrated|
+|tools/logviewer|migrated to https://github.com/tango-controls/LogViewer|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
 |tools/devicetree|Info needed|tickets not yet migrated|
-|classes/cpp/starter|Info needed|tickets not yet migrated|
+|classes/cpp/starter|migrated to https://github.com/tango-controls/starter|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
 |share/workbench|Info needed|tickets not yet migrated|
 |share/yat|Info needed|tickets not yet migrated|
 |share/nexuscpp|Info needed|tickets not yet migrated|
