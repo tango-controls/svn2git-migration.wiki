@@ -84,7 +84,7 @@ The following table will present the current status of the migration of the main
 |tools/classes2www|Info needed|tickets not yet migrated|
 |tools/pysynoptictree|Info needed|tickets not yet migrated|
 |tools/jive|migrated to https://github.com/tango-controls/jive|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
-|tools/atkpanel|Info needed|tickets not yet migrated|
+|tools/atkpanel|migrated to https://github.com/tango-controls/atk-panel|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
 |tools/tool_panels|deprecated|nothing to be done|
 |tools/pogo|migration in progress to https://github.com/tango-controls/starter|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
 |tools/pogo/pogo6|will not be migrated (deprecated)|tickets not yet migrated|
