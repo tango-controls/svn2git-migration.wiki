@@ -76,7 +76,7 @@ The following table will present the current status of the migration of the main
 |tools/test|Info needed|tickets not yet migrated|
 |tools/notifd2db|will not be migrated|Not applicable|
 |tools/vacca|Info needed|tickets not yet migrated|
-|tools/astor|migrated to https://github.com/tango-controls/astor|tickets not yet migrated|commits are forbidden on svn|
+|tools/astor|migrated to https://github.com/tango-controls/astor|tickets migrated|commits are forbidden on svn|
 |tools/weblauncher|Info needed|tickets not yet migrated|
 |tools/atktuning|migrated to https://github.com/tango-controls/atk-tuning|tickets not yet migrated|commits are forbidden on svn|
 |tools/panels|Info needed|tickets not yet migrated|
@@ -86,11 +86,11 @@ The following table will present the current status of the migration of the main
 |tools/jive|migrated to https://github.com/tango-controls/jive|tickets not yet migrated|commits are forbidden on svn|
 |tools/atkpanel|migrated to https://github.com/tango-controls/atk-panel|tickets not yet migrated|commits are forbidden on svn|
 |tools/tool_panels|deprecated|nothing to be done|
-|tools/pogo|migration in progress to https://github.com/tango-controls/starter|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
+|tools/pogo|migration in progress to https://github.com/tango-controls/pogo|tickets not yet migrated|commits are forbidden on svn|
 |tools/pogo/pogo6|will not be migrated (deprecated)|tickets not yet migrated|
 |tools/logviewer|migrated to https://github.com/tango-controls/LogViewer|tickets not yet migrated|commits are forbidden on svn|
 |tools/devicetree|Info needed|tickets not yet migrated|
-|classes/cpp/starter|migrated to https://github.com/tango-controls/starter|tickets not yet migrated|commits are forbidden on svn|
+|classes/cpp/starter|migrated to https://github.com/tango-controls/starter|tickets migrated|commits are forbidden on svn|
 |share/workbench|Info needed|tickets not yet migrated|
 |share/yat|Info needed|tickets not yet migrated|
 |share/nexuscpp|Info needed|tickets not yet migrated|
