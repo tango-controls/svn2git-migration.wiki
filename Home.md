@@ -86,9 +86,9 @@ The following table will present the current status of the migration of the main
 |tools/jive|migrated to https://github.com/tango-controls/jive|tickets migrated|commits are forbidden on svn|
 |tools/atkpanel|migrated to https://github.com/tango-controls/atk-panel|tickets not yet migrated|commits are forbidden on svn|
 |tools/tool_panels|deprecated|nothing to be done|
-|tools/pogo|migration in progress to https://github.com/tango-controls/pogo|tickets not yet migrated|commits are forbidden on svn|
-|tools/pogo/pogo6|will not be migrated (deprecated)|tickets not yet migrated|
-|tools/logviewer|migrated to https://github.com/tango-controls/LogViewer|tickets not yet migrated|commits are forbidden on svn|
+|tools/pogo|migrated to https://github.com/tango-controls/pogo|tickets migrated|commits are forbidden on svn|
+|tools/pogo/pogo6|will not be migrated (deprecated)|No ticket to migrate|
+|tools/logviewer|migrated to https://github.com/tango-controls/LogViewer|no ticket to be migrated?|commits are forbidden on svn|
 |tools/devicetree|Info needed|tickets not yet migrated|
 |classes/cpp/starter|migrated to https://github.com/tango-controls/starter|tickets migrated|commits are forbidden on svn|
 |share/workbench|Info needed|tickets not yet migrated|
