@@ -29,7 +29,7 @@ The following table will present the current status of the migration of the main
 |gui/tau|DO NOT MIGRATE|Obsolete.|
 |gui/qgraphicsplot|Info needed|tickets not yet migrated|
 |gui/taurus|DO NOT MIGRATE|Obsolete repo. Taurus is on a [separate project now](http:taurus-scada.org) .|
-|gui/atk|migrated to https://github.com/tango-controls/atk|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
+|gui/atk|migrated to https://github.com/tango-controls/atk|tickets not yet migrated|commits are forbidden on svn|
 |gui/qwt5-qt5|Info needed|tickets not yet migrated|
 |distrib/debian|will not be migrated|Not applicable|
 |api/java/client/web/client|Info needed|tickets not yet migrated|
@@ -76,21 +76,21 @@ The following table will present the current status of the migration of the main
 |tools/test|Info needed|tickets not yet migrated|
 |tools/notifd2db|will not be migrated|Not applicable|
 |tools/vacca|Info needed|tickets not yet migrated|
-|tools/astor|migrated to https://github.com/tango-controls/astor|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
+|tools/astor|migrated to https://github.com/tango-controls/astor|tickets not yet migrated|commits are forbidden on svn|
 |tools/weblauncher|Info needed|tickets not yet migrated|
-|tools/atktuning|migrated to https://github.com/tango-controls/atk-tuning|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
+|tools/atktuning|migrated to https://github.com/tango-controls/atk-tuning|tickets not yet migrated|commits are forbidden on svn|
 |tools/panels|Info needed|tickets not yet migrated|
 |tools/tango_admin|Info needed|tickets not yet migrated|
 |tools/classes2www|Info needed|tickets not yet migrated|
 |tools/pysynoptictree|Info needed|tickets not yet migrated|
-|tools/jive|migrated to https://github.com/tango-controls/jive|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
-|tools/atkpanel|migrated to https://github.com/tango-controls/atk-panel|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
+|tools/jive|migrated to https://github.com/tango-controls/jive|tickets not yet migrated|commits are forbidden on svn|
+|tools/atkpanel|migrated to https://github.com/tango-controls/atk-panel|tickets not yet migrated|commits are forbidden on svn|
 |tools/tool_panels|deprecated|nothing to be done|
 |tools/pogo|migration in progress to https://github.com/tango-controls/starter|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
 |tools/pogo/pogo6|will not be migrated (deprecated)|tickets not yet migrated|
-|tools/logviewer|migrated to https://github.com/tango-controls/LogViewer|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
+|tools/logviewer|migrated to https://github.com/tango-controls/LogViewer|tickets not yet migrated|commits are forbidden on svn|
 |tools/devicetree|Info needed|tickets not yet migrated|
-|classes/cpp/starter|migrated to https://github.com/tango-controls/starter|tickets not yet migrated|Allowed until next Tango release but all Sourceforge SVN commits shall be duplicated in Github.|
+|classes/cpp/starter|migrated to https://github.com/tango-controls/starter|tickets not yet migrated|commits are forbidden on svn|
 |share/workbench|Info needed|tickets not yet migrated|
 |share/yat|Info needed|tickets not yet migrated|
 |share/nexuscpp|Info needed|tickets not yet migrated|
@@ -102,7 +102,7 @@ The following table will present the current status of the migration of the main
 |bindings/igorpro|Info needed|tickets not yet migrated|
 |bindings/c_binding|Info needed|tickets not yet migrated|
 |bindings/matlab|Info needed|tickets not yet migrated|
-|bindings/labview|Info needed|tickets not yet migrated|
+|bindings/labview|Migrated to https://github.com/tango-controls/labview-binding|tickets not yet migrated|commits should probably be forbidden on svn (To be done)|
 
 ### tango-ds
 The following table will present the current status of the migration of the tango device servers (from [tango-ds](https://sourceforge.net/projects/tango-ds) Sourceforge project).
