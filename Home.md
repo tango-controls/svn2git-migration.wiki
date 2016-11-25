@@ -83,7 +83,7 @@ The following table will present the current status of the migration of the main
 |tools/tango_admin|Info needed|tickets not yet migrated|
 |tools/classes2www|Info needed|tickets not yet migrated|
 |tools/pysynoptictree|Info needed|tickets not yet migrated|
-|tools/jive|migrated to https://github.com/tango-controls/jive|tickets not yet migrated|commits are forbidden on svn|
+|tools/jive|migrated to https://github.com/tango-controls/jive|tickets migrated|commits are forbidden on svn|
 |tools/atkpanel|migrated to https://github.com/tango-controls/atk-panel|tickets not yet migrated|commits are forbidden on svn|
 |tools/tool_panels|deprecated|nothing to be done|
 |tools/pogo|migration in progress to https://github.com/tango-controls/pogo|tickets not yet migrated|commits are forbidden on svn|
