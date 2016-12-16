@@ -50,7 +50,7 @@ The following table will present the current status of the migration of the main
 |archiving/tool/AlarmArchivingGUI|Info needed|tickets not yet migrated|
 |archiving/tool/common/sgadArchivingGUI|Info needed|tickets not yet migrated|
 |archiving/tool/common/commonArchivingGUI|Info needed|tickets not yet migrated|
-|archiving/tool/PyTangoArchiving|Info needed|tickets not yet migrated|
+|archiving/tool/PyTangoArchiving||migrated to github.com/tango-controls |tickets migrated|
 |archiving/tool/hdbtdb/mamboArchivingGUI|Info needed|tickets not yet migrated|
 |archiving/api/AlarmArchivingApi|Info needed|tickets not yet migrated|
 |archiving/api/hdbtdbArchivingApi|Info needed|tickets not yet migrated|
@@ -75,7 +75,7 @@ The following table will present the current status of the migration of the main
 |archiving/server/HDBTDBArchivingWatcher|Info needed|tickets not yet migrated|
 |tools/test|Info needed|tickets not yet migrated|
 |tools/notifd2db|will not be migrated|Not applicable|
-|tools/vacca|Info needed|tickets not yet migrated|
+|tools/vacca|migrated to github.com/tango-controls/vacca |tickets migrated|
 |tools/astor|migrated to https://github.com/tango-controls/astor|tickets migrated|commits are forbidden on svn|
 |tools/weblauncher|Info needed|tickets not yet migrated|
 |tools/atktuning|migrated to https://github.com/tango-controls/atk-tuning|tickets not yet migrated|commits are forbidden on svn|
