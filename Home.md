@@ -50,7 +50,7 @@ The following table will present the current status of the migration of the main
 |archiving/tool/AlarmArchivingGUI|Info needed|tickets not yet migrated|
 |archiving/tool/common/sgadArchivingGUI|Info needed|tickets not yet migrated|
 |archiving/tool/common/commonArchivingGUI|Info needed|tickets not yet migrated|
-|archiving/tool/PyTangoArchiving||migrated to github.com/tango-controls |tickets migrated|
+|archiving/tool/PyTangoArchiving||migrated to https://github.com/tango-controls |tickets migrated|
 |archiving/tool/hdbtdb/mamboArchivingGUI|Info needed|tickets not yet migrated|
 |archiving/api/AlarmArchivingApi|Info needed|tickets not yet migrated|
 |archiving/api/hdbtdbArchivingApi|Info needed|tickets not yet migrated|
@@ -75,14 +75,14 @@ The following table will present the current status of the migration of the main
 |archiving/server/HDBTDBArchivingWatcher|Info needed|tickets not yet migrated|
 |tools/test|Info needed|tickets not yet migrated|
 |tools/notifd2db|will not be migrated|Not applicable|
-|tools/vacca|migrated to github.com/tango-controls/vacca |tickets migrated|
+|tools/vacca|migrated to https://github.com/tango-controls/vacca |tickets migrated|
 |tools/astor|migrated to https://github.com/tango-controls/astor|tickets migrated|commits are forbidden on svn|
 |tools/weblauncher|Info needed|tickets not yet migrated|
 |tools/atktuning|migrated to https://github.com/tango-controls/atk-tuning|tickets not yet migrated|commits are forbidden on svn|
 |tools/panels|Info needed|tickets not yet migrated|
 |tools/tango_admin|Info needed|tickets not yet migrated|
 |tools/classes2www|Info needed|tickets not yet migrated|
-|tools/pysynoptictree|Info needed|tickets not yet migrated|
+|tools/pysynoptictree|OBSOLETE, replaced by Vacca|tickets not yet migrated|
 |tools/jive|migrated to https://github.com/tango-controls/jive|tickets migrated|commits are forbidden on svn|
 |tools/atkpanel|migrated to https://github.com/tango-controls/atk-panel|tickets not yet migrated|commits are forbidden on svn|
 |tools/tool_panels|deprecated|nothing to be done|
@@ -96,7 +96,7 @@ The following table will present the current status of the migration of the main
 |share/nexuscpp|Info needed|tickets not yet migrated|
 |share/weblauncher|Info needed|tickets not yet migrated|
 |share/imagej|Info needed|tickets not yet migrated|
-|share/synoptictree|Info needed|tickets not yet migrated|
+|share/synoptictree|OBSOLETE, replaced by VACCA|tickets not yet migrated|
 |share/yat4tango|Info needed|tickets not yet migrated|
 |share/nexus4tango|Info needed|tickets not yet migrated|
 |bindings/igorpro|Info needed|tickets not yet migrated|
@@ -112,6 +112,7 @@ The following table will present the current status of the migration of the tang
 |Clients/python/Panic|migrated to https://github.com/tango-controls/PANIC|tickets not yet migrated|Commits are forbidden on svn Sourceforge|
 |DeviceClasses/SoftwareSystem/PyAlarm|migrated to https://github.com/tango-controls/PANIC|tickets not yet migrated|Commits are forbidden on svn Sourceforge|
 |DeviceClasses/Simulators/SimulatorDS|migrated to https://github.com/tango-controls/SimulatorDS|tickets not yet migrated|Commits are forbidden on svn Sourceforge|
+|DeviceClasses/Simulators/PySignalSimulator|OBSOLETE, replaced by SimulatorDS|tickets not yet migrated|Commits are forbidden on svn Sourceforge|
 
 The other Tango device servers will be migrated in an automated way probably once all the tango-cs projects will have been migrated, unless device servers maintainers want to do the job themselves before like Sergi Rubio did for PANIC software.
 
